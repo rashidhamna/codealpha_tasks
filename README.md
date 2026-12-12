@@ -1,7 +1,7 @@
 # CodeAlpha Cyber Security Internship - Tasks
 
 **Intern:** Hamna Rashid                                                                                 
-**Domain:** Cyber Security
+**Domain:** Cyber Security                                                          
 **Program:** CodeAlpha Virtual Internship (December 2026 Batch)
 
 This repository contains my completed tasks for the CodeAlpha Cyber Security internship.
